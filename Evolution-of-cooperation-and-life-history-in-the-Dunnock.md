@@ -39,10 +39,32 @@ Optimal effort for individual i, given effort E<sub>o</sub> by partner can be fo
 
 * **E<sub>i</sub><sup>*</sup> = L<sub>i</sub> - kE<sub>o</sub>/(Nc + k)**
 </br>
-* **L<sub>i</sub> = ln(P<sub>i</sub>Jk)/V<sub>i</sub> + c + kA
+* **L<sub>i</sub> = ln(P<sub>i</sub>Jk)/V<sub>i</sub> + c + kA**
 </br>
 </br>
 </br>
 
-Nash equilibrium can be found by solving the simultaneous equations for optimal allocation of male and female. Alternatively, curves specified by equation can be plotted. If the curves (straight lines, here) intersect, then point of intersection is the Nash equilibrium. 
+Nash equilibrium can be found by solving the simultaneous equations for optimal allocation of male and female. Alternatively, curves specified by equation can be plotted. If the curves (straight lines, here) intersect, then point of intersection is the Nash equilibrium.
+![HD3](https://user-images.githubusercontent.com/59550697/89847194-f16e2800-dba0-11ea-9d6f-99aa0fb3c5d7.PNG)
+
+Intersection point of lines is the stable point. Any deviation in male and female effort results in evolution towards the intersection allocations. This can be observed in the graph by following the numbers.
+
+## Conclusion
+
+One of the things that I felt this paper lacked was a clear distinction between events that take place over behavioral time and those that take place over evolutionary time. Here, efforts of the parents clearly only change over the course of evolution. In behavioral time, parents should not be able to respond to changes in effort by partner. They should only be capable of a sealed bid. However, the authors note that the model animal _Prunella modularis_ changes allocation circumstantially. Females respond to mate removal or death by partially compensating. Males on the other hand, change allocation based on expectation of paternity. This takes place in the life time of the animal so care does not seem to be strictly genetically encoded. Instead, it seems to depend on social and life history conditions. 
+
+### Important Questions
+
+* _Does the model take into account the outside options available to parents?_ 
+</br>
+The model only takes into account the case where parents are involved in bi-parental care so outside options are not taken into account. 
+</br>
+</br>
+
+* _How is negotiation defined?_ 
+</br>
+</br>
+Parents are not capable of negotiating as per model. The efforts of parents are genetically determined and only change over the course of evolution.
+
+ 
 
