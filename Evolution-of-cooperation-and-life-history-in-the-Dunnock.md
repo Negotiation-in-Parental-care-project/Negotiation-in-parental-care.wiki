@@ -25,9 +25,5 @@ This paper by Houston and Davies is the first to develop a game theoretical mode
 <br/>
 
 * **Individual's survival = V<sub>i</sub>( 1 - e<sup>(-c(1 - NE<sub>i</sub>))</sup>)**
-<br/>
-<br/>
 
-![HD1](https://user-images.githubusercontent.com/59550697/89844064-0d210080-db98-11ea-819a-c1c8f8b870a1.png
-
-
+![HD1](https://user-images.githubusercontent.com/59550697/89845285-ad2c5900-db9b-11ea-9f5f-270001ef801e.png)
