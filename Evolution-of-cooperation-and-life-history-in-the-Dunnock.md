@@ -38,7 +38,7 @@ Optimal effort for individual i, given effort E<sub>o</sub> by partner can be fo
 <br/>
 
 * **E<sub>i</sub><sup>*</sup> = L<sub>i</sub> - kE<sub>o</sub>/(Nc + k)**
-</br>
+
 * **L<sub>i</sub> = ln(P<sub>i</sub>Jk)/V<sub>i</sub> + c + kA**
 </br>
 </br>
@@ -65,6 +65,23 @@ The model only takes into account the case where parents are involved in bi-pare
 </br>
 </br>
 Parents are not capable of negotiating as per model. The efforts of parents are genetically determined and only change over the course of evolution.
+</br>
+
+* _Does model predict sex based asymmetry in levels of care?_
+</br>
+The baseline model does not predict asymmetry in care allocations. However, changing life history conditions like parentage, mortality etc can give results where one sex is selected to care more than the other.
+
+</br>
+
+* _Does model span over evolutionary or behavioral time?_
+</br>
+
+Model is strictly over evolutionary time.
+</br>
+
+* _What is evolving?_
+</br>
+The efforts of the parents is subject to evolution. 
 
  
 
