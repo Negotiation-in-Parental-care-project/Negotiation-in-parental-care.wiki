@@ -2,7 +2,7 @@ This paper by Houston and Davies is the first to develop a game theoretical mode
 
 # Model Basics
 
-**Parameter table:**
+## Parameter table:
 
 |  Variable  |  Description  |
 |------------|---------------|
@@ -16,9 +16,14 @@ This paper by Houston and Davies is the first to develop a game theoretical mode
 |V<sub>i</sub>| Baseline mortality|
 |c|Relates effort to mortality of parent|
 
-**Equations:**
+## Equations:
+<br/>
+<br/>
+* **Young Raised = P<sub>i</sub>NJ(1 - e<sup>(-k(E<sub>i</sub> + E<sub>o</sub> - A))</sup>)**<br/>
+<br/>
+<br/>
+* **Individual's survival = V<sub>i</sub>( 1 - e<sup>(-c(1 - NE<sub>i</sub>))</sup>)**
+<br/>
+<br/>
 
-!/HD1.png!
-
-nsxnsnj
 
